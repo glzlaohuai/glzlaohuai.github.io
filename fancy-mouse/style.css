@@ -1,0 +1,15 @@
+:root {
+  color-scheme: light dark;
+  font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+body { margin: 0; background: Canvas; color: CanvasText; }
+main { max-width: 44rem; margin: auto; padding: 2.5rem 1.25rem; overflow-wrap: anywhere; }
+header { display: flex; align-items: center; gap: .75rem; font-size: 1.125rem; }
+header img { display: block; border-radius: 8px; }
+h1 { font-size: 2rem; margin: 1.5rem 0 .5rem; }
+h2 { font-size: 1.125rem; margin: 1.5rem 0 .25rem; }
+p { margin: .5rem 0 1rem; }
+section, footer { border-top: 1px solid GrayText; margin-top: 1.75rem; }
+footer { padding-top: 1rem; }
